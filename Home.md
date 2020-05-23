@@ -1,5 +1,6 @@
 Development Status
 ---
+* 2020 May 23 [Virtually Maker Faire 2020](https://www.facebook.com/makemagazine/videos/1309695936033035/?comment_id=1309901422679153&notif_id=1590207045528387&notif_t=video_reply)
 * 2020 Apr 25 [NinjaLAMP](https://github.com/hisashin/NinjaLAMP) released as byproduct
 * 2020 Apr 04 Create Repositories [Ninja-qPCR](https://github.com/hisashin/Ninja-qPCR) and [Ninja-qPCR-web](https://github.com/hisashin/Ninja-qPCR-web)
 * 2020 Mar 27 [Create Progress Chart](https://docs.google.com/spreadsheets/d/1iU2gII_kSwVGeW8FTEcDqT59ksJSpKEOyM9GNM40jL0/edit#gid=0)
