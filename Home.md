@@ -1,5 +1,8 @@
 Development Status
 ---
+* Check latest updates [here](https://www.facebook.com/hisakawa)
+* 2021 Aug 27 [version 1.4](https://bit.ly/3jllS8R) released
+...
 * 2020 May 23 [Virtually Maker Faire 2020](https://www.facebook.com/makemagazine/videos/1309695936033035/?comment_id=1309901422679153&notif_id=1590207045528387&notif_t=video_reply)
 * 2020 May 13 First [circuit diagram](https://github.com/hisashin/Ninja-qPCR/blob/master/images/circuit_diagram_200523.jpg)
 * 2020 Apr 25 [NinjaLAMP](https://github.com/hisashin/NinjaLAMP) released as byproduct
